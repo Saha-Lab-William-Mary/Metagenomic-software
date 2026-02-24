@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+aquery.duckdb
+all_merged.csv
+metadata_only.csv
