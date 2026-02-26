@@ -4,6 +4,8 @@ import duckdb
 import pandas as pd
 import re 
 import requests
+import subprocess  
+import time
 
 # Configuration and Initialization
 
